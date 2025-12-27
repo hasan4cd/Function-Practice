@@ -24,6 +24,31 @@ function num(a,b) {
 document.writeln(num(15,30));
 document.writeln("<br><br>");
 
+// Question NO 4
+function calc(n1, n2, o) {
+  let r;
+
+  if (o === "+") {
+    r = n1 + n2;
+  } 
+  else if (o === "-") {
+    r = n1 - n2;
+  } 
+  else if (o === "*") {
+    r = n1 * n2;
+  } 
+  else if (o === "/") {
+    r = n1 / n2;
+  } 
+  else {
+    r = "Error";
+  }
+  return r;
+}  
+
+document.writeln(calc(75,30,"-"));
+document.writeln("<br><br>");
+
 // Question NO 5
 function multiply(c,d) {
     return c * d;
@@ -41,13 +66,15 @@ document.writeln(all(6,5,4,3,2,1));
 document.writeln("<br><br>");
 
 // Question NO 7
+let on = prompt("Enter Smallest Number");
+let off = prompt("Enter Largest Number");
+
 function count(on, off) {
   let x = "";
 
   for (let i = on; i <= off; i++) {
     x += i + " ";
-    x.innerHTML;
   }
-
+  return x;
 }
-document.writeln(count(1, 10));
+document.writeln(count(on, off));
